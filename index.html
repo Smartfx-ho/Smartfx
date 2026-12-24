@@ -8,118 +8,34 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800&display=swap">
-<style>
-:root{--navy:#0B1F4D;--deep:#061233;--gold:#F5C542;--blue:#6C8CFF;--ice:#E8EEFF;--line:rgba(232,238,255,.16)}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font-family:Montserrat,system-ui,sans-serif;background:var(--deep);color:var(--ice);line-height:1.65;font-size:16px}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:20;background:rgba(6,18,51,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
-header img{height:44px;width:auto;border-radius:6px;display:block}
-nav{display:flex;gap:22px;font-size:14px;font-weight:500}
-nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--gold)}
-.lang{display:flex;border:1px solid var(--gold);border-radius:999px;overflow:hidden}
-.lang button{background:none;border:0;color:var(--ice);font:600 13px Montserrat,sans-serif;padding:6px 14px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--gold);color:var(--navy)}
-@media(max-width:860px){nav{display:none}}
-.hero{background:url(hero-bg.svg) center/cover,var(--navy);padding:96px 0 72px;border-bottom:1px solid var(--line)}
-.hero h1{font-size:clamp(34px,6vw,68px);font-weight:800;line-height:1.08;max-width:15em;letter-spacing:-.01em}
-.hero p{max-width:34em;margin:22px 0 32px;font-size:18px;opacity:.9}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:13px 26px;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid var(--gold);cursor:pointer;font:600 15px Montserrat,sans-serif}
-.btn.pri{background:var(--gold);color:var(--navy)}.btn.pri:hover{background:#ffd966}
-.btn.sec{background:transparent;color:var(--gold)}.btn.sec:hover{background:rgba(245,197,66,.12)}
-.tape{background:var(--navy);min-height:78px;border-bottom:1px solid var(--line)}
-section{padding:84px 0}
-section.alt{background:var(--navy)}
-h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;margin-bottom:10px}
-.lead{opacity:.8;max-width:40em;margin-bottom:40px}
-.two{display:grid;grid-template-columns:3fr 2fr;gap:24px}
-@media(max-width:900px){.two{grid-template-columns:1fr}}
-.tv{min-height:480px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:rgba(6,18,51,.6)}
-.svc{border-top:1px solid var(--line)}
-.svc>div{display:grid;grid-template-columns:minmax(200px,1fr) 2fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
-.svc h3{font-size:19px;color:var(--gold)}
-@media(max-width:700px){.svc>div{grid-template-columns:1fr;gap:4px}}
-.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px}
-.team div{text-align:center}
-.team img{width:150px;height:150px}
-.team h3{margin-top:14px;font-size:17px}
-.team span{display:block;color:var(--gold);font-size:14px;font-weight:500}
-.team p{font-size:14px;opacity:.75;margin-top:6px}
-.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
-.proj img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
-.proj h3{margin:14px 0 4px;font-size:18px}
-.proj p{opacity:.8;font-size:15px}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-@media(max-width:800px){.contact{grid-template-columns:1fr}}
-.info p{margin-bottom:14px}.info b{color:var(--gold);display:block;font-size:14px}
-form{display:grid;gap:12px}
-label{font-size:14px;font-weight:500}
-input,textarea{width:100%;margin-top:4px;padding:12px;border-radius:8px;border:1px solid var(--line);background:var(--deep);color:var(--ice);font:15px Montserrat,sans-serif}
-input:focus,textarea:focus{border-color:var(--gold);outline:none}
-footer{padding:28px 0;font-size:13px;opacity:.75;border-top:1px solid var(--line);text-align:center}
-.note{background:var(--gold);color:var(--navy);font-size:13px;font-weight:600;text-align:center;padding:6px 12px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="note" data-i="note"></div>
 <header><div class="wrap">
-  <a href="#top"><img src="logo.jpg" alt="Smart FX – Intelligent Market Analysis"></a>
-  <nav>
-    <a href="#markets" data-i="n_markets"></a><a href="#news" data-i="n_news"></a><a href="#services" data-i="n_services"></a>
-    <a href="#team" data-i="n_team"></a><a href="#projects" data-i="n_projects"></a><a href="#contact" data-i="n_contact"></a>
-  </nav>
+  <a href="index.html"><img src="logo.jpg" alt="Smart FX – Intelligent Market Analysis"></a>
+  <nav><a href="index.html" data-i="n_home"></a><a href="about.html" data-i="n_about"></a><a href="vision-mission.html" data-i="n_vm"></a><a href="services.html" data-i="n_services"></a><a href="team.html" data-i="n_team"></a><a href="contact.html" data-i="n_contact"></a></nav>
   <div class="lang" role="group" aria-label="Language">
     <button data-l="en" aria-pressed="true">EN</button><button data-l="tr" aria-pressed="false">TR</button>
   </div>
+  <button class="menu" aria-label="Menu" aria-expanded="false">&#9776;</button>
 </div></header>
-
-<main id="top">
+<main class="page">
 <div class="hero"><div class="wrap">
   <h1 data-i="h1"></h1>
   <p data-i="sub"></p>
-  <div class="btns"><a class="btn pri" href="#contact" data-i="cta1"></a><a class="btn sec" href="#markets" data-i="cta2"></a></div>
+  <div class="btns"><a class="btn pri" href="contact.html" data-i="cta1"></a><a class="btn sec" href="#markets" data-i="cta2"></a></div>
 </div></div>
 <div class="tape" id="tape"></div>
-
-<section id="markets"><div class="wrap">
+<section><div class="wrap">
   <h2 data-i="n_markets"></h2><p class="lead" data-i="mk_lead"></p>
   <div class="tv" id="overview"></div>
 </div></section>
-
-<section id="news" class="alt"><div class="wrap">
+<section class="alt"><div class="wrap">
   <h2 data-i="n_news"></h2><p class="lead" data-i="nw_lead"></p>
   <div class="tv" id="timeline"></div>
 </div></section>
-
-<section id="services"><div class="wrap">
-  <h2 data-i="n_services"></h2><p class="lead" data-i="sv_lead"></p>
-  <div class="svc">
-    <div><h3 data-i="s1t"></h3><p data-i="s1d"></p></div>
-    <div><h3 data-i="s2t"></h3><p data-i="s2d"></p></div>
-    <div><h3 data-i="s3t"></h3><p data-i="s3d"></p></div>
-    <div><h3 data-i="s4t"></h3><p data-i="s4d"></p></div>
-    <div><h3 data-i="s5t"></h3><p data-i="s5d"></p></div>
-    <div><h3 data-i="s6t"></h3><p data-i="s6d"></p></div>
-  </div>
-</div></section>
-
-<section id="team" class="alt"><div class="wrap">
-  <h2 data-i="n_team"></h2><p class="lead" data-i="tm_lead"></p>
-  <div class="team">
-    <div><img src="team-1.svg" alt=""><h3>Ahmet Yılmaz</h3><span data-i="r1"></span><p data-i="b1"></p></div>
-    <div><img src="team-2.svg" alt=""><h3>Elif Demir</h3><span data-i="r2"></span><p data-i="b2"></p></div>
-    <div><img src="team-3.svg" alt=""><h3>Murat Kaya</h3><span data-i="r3"></span><p data-i="b3"></p></div>
-    <div><img src="team-4.svg" alt=""><h3>Zeynep Arslan</h3><span data-i="r4"></span><p data-i="b4"></p></div>
-  </div>
-</div></section>
-
-<section id="projects"><div class="wrap">
+<section><div class="wrap">
   <h2 data-i="n_projects"></h2><p class="lead" data-i="pj_lead"></p>
   <div class="proj">
     <div><img src="project-1.svg" alt=""><h3 data-i="p1t"></h3><p data-i="p1d"></p></div>
@@ -127,110 +43,8 @@ footer{padding:28px 0;font-size:13px;opacity:.75;border-top:1px solid var(--line
     <div><img src="project-3.svg" alt=""><h3 data-i="p3t"></h3><p data-i="p3d"></p></div>
   </div>
 </div></section>
-
-<section id="contact" class="alt"><div class="wrap">
-  <h2 data-i="n_contact"></h2><p class="lead" data-i="ct_lead"></p>
-  <div class="contact">
-    <div class="info">
-      <p><b data-i="ad_l"></b><span data-i="ad"></span></p>
-      <p><b>Email</b><a href="mailto:smartfx.project@gmail.com">smartfx.project@gmail.com</a></p>
-      <p><b data-i="ph_l"></b><a href="tel:+900000000000">+90 000 000 00 00</a></p>
-      <p><b data-i="wa_l"></b><a href="https://wa.me/900000000000" target="_blank" rel="noopener">wa.me/900000000000</a></p>
-      <p><b data-i="wb_l"></b><a href="#top">smartfx.github.io</a></p>
-    </div>
-    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-      <label><span data-i="f_name"></span><input name="name" required></label>
-      <label><span>Email</span><input name="email" type="email" required></label>
-      <label><span data-i="f_phone"></span><input name="phone" type="tel"></label>
-      <label><span data-i="f_msg"></span><textarea name="message" rows="4"></textarea></label>
-      <button class="btn pri" type="submit" data-i="f_send"></button>
-    </form>
-  </div>
-</div></section>
 </main>
 <footer><div class="wrap"><p data-i="disc"></p><p>© 2026 Smart FX</p></div></footer>
-
-<script>
-const T={
-en:{note:"University project – all names and details are fictional and not financial advice.",
-n_markets:"Live prices",n_news:"Daily news",n_services:"Services",n_team:"Team",n_projects:"Projects",n_contact:"Contact",
-h1:"Read the market before it moves.",sub:"Financial management, investment consulting and market education, with live prices and daily news in one place.",
-cta1:"Register now",cta2:"See live prices",
-mk_lead:"Gold, silver, oil and the major currency pairs, updated in real time.",nw_lead:"Headlines from the forex and commodity markets, refreshed through the day.",
-sv_lead:"From your first budget to your first trade.",
-s1t:"Financial management",s1d:"Budgeting, risk limits and portfolio tracking for individuals and small businesses.",
-s2t:"Investment consulting",s2d:"One-to-one sessions to set goals, time horizon and a risk-aware plan.",
-s3t:"Financial market education",s3d:"Courses on forex, gold, oil and technical analysis, from the first trade to a full strategy.",
-s4t:"Trading software training",s4d:"Hands-on training for MetaTrader 5, TradingView and Excel.",
-s5t:"Ways to earn",s5d:"Trading, copy trading, affiliate programmes and content creation, explained together with their risks.",
-s6t:"Forex platform reviews",s6d:"Independent comparison of brokers and platforms: fees, regulation and tools.",
-tm_lead:"The people behind Smart FX (sample team for the project).",
-r1:"Founder & CEO",b1:"Leads strategy and client relations.",r2:"Head of Research",b2:"Writes daily market analysis.",
-r3:"Senior Trader & Instructor",b3:"Teaches platforms and trading software.",r4:"Financial Advisor",b4:"Runs personal finance and investment sessions.",
-pj_lead:"Sample projects completed by the team.",
-p1t:"Family portfolio plan",p1d:"Budget and diversified portfolio for a household of four.",
-p2t:"Forex basics bootcamp",p2d:"Six-week course for 40 participants.",
-p3t:"Broker comparison report",p3d:"Fees, tools and regulation across eight platforms.",
-ct_lead:"Register through the form, call us or message us on WhatsApp.",
-ad_l:"Address",ad:"Gazimağusa, North Cyprus (sample address)",ph_l:"Phone",wa_l:"WhatsApp",wb_l:"Website",
-f_name:"Full name",f_phone:"Phone",f_msg:"Message",f_send:"Send registration",
-disc:"Trading in financial markets involves risk. Content here is for education only.",
-tab1:"Commodities",tab2:"Forex",gold:"Gold",silver:"Silver",oil:"Crude oil (WTI)",loc:"en"},
-tr:{note:"Üniversite projesi – tüm isimler ve bilgiler kurgusaldır, yatırım tavsiyesi değildir.",
-n_markets:"Canlı fiyatlar",n_news:"Günlük haberler",n_services:"Hizmetler",n_team:"Ekip",n_projects:"Projeler",n_contact:"İletişim",
-h1:"Piyasayı hareket etmeden önce okuyun.",sub:"Finansal yönetim, yatırım danışmanlığı ve piyasa eğitimi; canlı fiyatlar ve günlük haberler tek yerde.",
-cta1:"Hemen kayıt olun",cta2:"Canlı fiyatları gör",
-mk_lead:"Altın, gümüş, petrol ve ana döviz pariteleri, anlık olarak güncellenir.",nw_lead:"Forex ve emtia piyasalarından başlıklar, gün boyu yenilenir.",
-sv_lead:"İlk bütçenizden ilk işleminize kadar.",
-s1t:"Finansal yönetim",s1d:"Bireyler ve küçük işletmeler için bütçeleme, risk limitleri ve portföy takibi.",
-s2t:"Yatırım danışmanlığı",s2d:"Hedef, vade ve riske duyarlı bir plan belirlemek için birebir görüşmeler.",
-s3t:"Finansal piyasa eğitimi",s3d:"Forex, altın, petrol ve teknik analiz dersleri; ilk işlemden eksiksiz bir stratejiye.",
-s4t:"İşlem yazılımı eğitimi",s4d:"MetaTrader 5, TradingView ve Excel için uygulamalı eğitim.",
-s5t:"Gelir yöntemleri",s5d:"Alım satım, kopya işlem, ortaklık programları ve içerik üretimi; riskleriyle birlikte anlatılır.",
-s6t:"Forex platform incelemeleri",s6d:"Aracı kurum ve platformların bağımsız karşılaştırması: ücretler, regülasyon ve araçlar.",
-tm_lead:"Smart FX'in arkasındaki insanlar (proje için örnek ekip).",
-r1:"Kurucu ve CEO",b1:"Strateji ve müşteri ilişkilerini yönetir.",r2:"Araştırma Direktörü",b2:"Günlük piyasa analizlerini yazar.",
-r3:"Kıdemli Trader ve Eğitmen",b3:"Platform ve işlem yazılımı eğitimi verir.",r4:"Finansal Danışman",b4:"Kişisel finans ve yatırım görüşmelerini yürütür.",
-pj_lead:"Ekibin tamamladığı örnek projeler.",
-p1t:"Aile portföy planı",p1d:"Dört kişilik bir hane için bütçe ve çeşitlendirilmiş portföy.",
-p2t:"Forex temelleri kampı",p2d:"40 katılımcıyla altı haftalık eğitim.",
-p3t:"Aracı kurum karşılaştırma raporu",p3d:"Sekiz platformda ücretler, araçlar ve regülasyon.",
-ct_lead:"Form ile kayıt olun, bizi arayın veya WhatsApp'tan yazın.",
-ad_l:"Adres",ad:"Gazimağusa, KKTC (örnek adres)",ph_l:"Telefon",wa_l:"WhatsApp",wb_l:"Web sitesi",
-f_name:"Ad soyad",f_phone:"Telefon",f_msg:"Mesaj",f_send:"Kaydı gönder",
-disc:"Finansal piyasalarda işlem yapmak risk içerir. Buradaki içerik yalnızca eğitim amaçlıdır.",
-tab1:"Emtialar",tab2:"Forex",gold:"Altın",silver:"Gümüş",oil:"Ham petrol (WTI)",loc:"tr"}};
-
-function tv(id,name,cfg){
-  const c=document.getElementById(id);
-  c.innerHTML='<div class="tradingview-widget-container__widget"></div>';
-  const s=document.createElement('script');
-  s.src='https://s3.tradingview.com/external-embedding/embed-widget-'+name+'.js';
-  s.async=true;s.textContent=JSON.stringify(cfg);
-  c.appendChild(s);
-}
-function widgets(t){
-  const common={colorTheme:"dark",isTransparent:true,locale:t.loc};
-  tv('tape','ticker-tape',{...common,displayMode:"adaptive",showSymbolLogo:false,symbols:[
-    {proName:"OANDA:XAUUSD",title:t.gold},{proName:"OANDA:XAGUSD",title:t.silver},{proName:"TVC:USOIL",title:t.oil},
-    {proName:"FX:EURUSD",title:"EUR/USD"},{proName:"FX:GBPUSD",title:"GBP/USD"},{proName:"FX:USDJPY",title:"USD/JPY"},
-    {proName:"FX:USDCHF",title:"USD/CHF"},{proName:"FX:USDTRY",title:"USD/TRY"}]});
-  tv('overview','market-overview',{...common,dateRange:"1D",showChart:true,showSymbolLogo:false,showFloatingTooltip:false,width:"100%",height:480,
-    tabs:[{title:t.tab1,symbols:[{s:"OANDA:XAUUSD",d:t.gold},{s:"OANDA:XAGUSD",d:t.silver},{s:"TVC:USOIL",d:t.oil}]},
-          {title:t.tab2,symbols:[{s:"FX:EURUSD",d:"EUR/USD"},{s:"FX:GBPUSD",d:"GBP/USD"},{s:"FX:USDJPY",d:"USD/JPY"},{s:"FX:USDCHF",d:"USD/CHF"},{s:"FX:AUDUSD",d:"AUD/USD"},{s:"FX:USDCAD",d:"USD/CAD"}]}]});
-  tv('timeline','timeline',{...common,feedMode:"market",market:"forex",displayMode:"regular",width:"100%",height:480});
-}
-function setLang(l){
-  const t=T[l];
-  document.documentElement.lang=l;
-  document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t[e.dataset.i]);
-  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
-  try{localStorage.setItem('lang',l)}catch(e){}
-  widgets(t);
-}
-document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
-let start='en';try{start=localStorage.getItem('lang')||'en'}catch(e){}
-setLang(start);
-</script>
+<script src="main.js"></script>
 </body>
 </html>
